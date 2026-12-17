@@ -5,7 +5,7 @@
 
 Data Analyst with TripleTen certification and Industrial Engineering 
 background. This repository contains data analysis projects using 
-Python, SQL and Tableau.
+Python, SQL, Tableau and Power BI.
 
 ## Projects
 
@@ -19,7 +19,7 @@ Python, SQL and Tableau.
 ## Technical Skills
 - Python (Pandas, Matplotlib, Seaborn, Scipy)
 - SQL (PostgreSQL, SQLite)
-- Power BI (DAX)
+- Tableau, Power BI (DAX)
 - Excel
 - GitHub
 
@@ -37,7 +37,7 @@ Python, SQL and Tableau.
 
 Analista de Datos con certificación en TripleTen y formación en 
 Ingeniería Industrial. Este repositorio contiene proyectos de 
-análisis de datos usando Python, SQL y Tableau.
+análisis de datos usando Python, SQL, Tableau y Power BI.
 
 ## Proyectos
 
@@ -51,7 +51,7 @@ análisis de datos usando Python, SQL y Tableau.
 ## Habilidades técnicas
 - Python (Pandas, Matplotlib, Seaborn, Scipy)
 - SQL (PostgreSQL, SQLite)
-- Power BI (DAX)
+- Tableau, Power BI (DAX)
 - Excel
 - GitHub
 
