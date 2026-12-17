@@ -15,6 +15,7 @@ Python, SQL, Tableau and Power BI.
 | [Inflation Analysis in Mexico by Presidential Term 2007-2024](./analisis-inflacion-mexico) | Analysis of annual inflation across three presidential administrations using real INEGI/Banxico data and SQLite | Python, Pandas, SQLite, Matplotlib, Seaborn, SciPy |
 | [Retail Sales Analysis 2023](./analisis-ventas-retail) | Analysis of 58k transactions including seasonality, top products, international markets and RFM customer segmentation, plus an interactive Power BI dashboard | Python, Pandas, Matplotlib, NumPy, Power BI, DAX |
 | [Marketing Executive Summary Dashboard](./tcs-marketing-dashboard) | Interactive dashboard with KPI cards, channel and data source performance, campaign table and monthly trends, built with simulated marketing data | HTML, JavaScript, Chart.js |
+| [Federal Public Procurement Analysis 2023-2025](./analisis-contrataciones-publicas) | Analysis of 412k federal government contracts: direct award vs. public tender by number and amount, main exception causes, top institutions, supplier concentration and company size, using open data from Compras MX | Python, Pandas, Matplotlib |
 
 ## Technical Skills
 - Python (Pandas, Matplotlib, Seaborn, Scipy)
@@ -47,6 +48,7 @@ análisis de datos usando Python, SQL, Tableau y Power BI.
 | [Análisis de Inflación en México por Sexenio 2007-2024](./analisis-inflacion-mexico) | Análisis de la inflación anual en tres sexenios presidenciales usando datos reales del INEGI/Banxico y SQLite | Python, Pandas, SQLite, Matplotlib, Seaborn, SciPy |
 | [Análisis de Ventas Retail 2023](./analisis-ventas-retail) | Análisis de 58k transacciones: estacionalidad, top productos, mercados internacionales y segmentación RFM de clientes, además de un dashboard interactivo en Power BI | Python, Pandas, Matplotlib, NumPy, Power BI, DAX |
 | [Dashboard Ejecutivo de Marketing](./tcs-marketing-dashboard) | Dashboard interactivo con tarjetas de KPIs, rendimiento por canal y fuente de datos, tabla de campañas y tendencia mensual, con datos de marketing simulados | HTML, JavaScript, Chart.js |
+| [Análisis de Contrataciones Públicas Federales 2023-2025](./analisis-contrataciones-publicas) | Análisis de 412 mil contratos del gobierno federal: adjudicación directa frente a licitación por número e importe, causas de excepción, instituciones, concentración de proveedores y tamaño de empresa, con datos abiertos de Compras MX | Python, Pandas, Matplotlib |
 
 ## Habilidades técnicas
 - Python (Pandas, Matplotlib, Seaborn, Scipy)
