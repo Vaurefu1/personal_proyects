@@ -13,12 +13,13 @@ Python, SQL and Tableau.
 |---------|-------------|-------|
 | [Labor Market Analysis in Mexico 2020-2024](./analisis-mercado-laboral-mexico) | Exploratory analysis of unemployment and labor informality by state using INEGI data | Python, Pandas, Matplotlib, Seaborn |
 | [Inflation Analysis in Mexico by Presidential Term 2007-2024](./analisis-inflacion-mexico) | Analysis of annual inflation across three presidential administrations using real INEGI/Banxico data and SQLite | Python, Pandas, SQLite, Matplotlib, Seaborn, SciPy |
-| [Retail Sales Analysis 2023](./analisis-ventas-retail) | Exploratory analysis of 58k transactions including seasonality, top products, international markets and RFM customer segmentation | Python, Pandas, Matplotlib, NumPy |
+| [Retail Sales Analysis 2023](./analisis-ventas-retail) | Analysis of 58k transactions including seasonality, top products, international markets and RFM customer segmentation, plus an interactive Power BI dashboard | Python, Pandas, Matplotlib, NumPy, Power BI, DAX |
+| [Marketing Executive Summary Dashboard](./tcs-marketing-dashboard) | Interactive dashboard with KPI cards, channel and data source performance, campaign table and monthly trends, built with simulated marketing data | HTML, JavaScript, Chart.js |
 
 ## Technical Skills
 - Python (Pandas, Matplotlib, Seaborn, Scipy)
 - SQL (PostgreSQL, SQLite)
-- Tableau
+- Power BI (DAX)
 - Excel
 - GitHub
 
@@ -44,12 +45,13 @@ análisis de datos usando Python, SQL y Tableau.
 |----------|-------------|--------------|
 | [Análisis del Mercado Laboral en México 2020-2024](./analisis-mercado-laboral-mexico) | Análisis exploratorio del desempleo e informalidad laboral por estado usando datos del INEGI | Python, Pandas, Matplotlib, Seaborn |
 | [Análisis de Inflación en México por Sexenio 2007-2024](./analisis-inflacion-mexico) | Análisis de la inflación anual en tres sexenios presidenciales usando datos reales del INEGI/Banxico y SQLite | Python, Pandas, SQLite, Matplotlib, Seaborn, SciPy |
-| [Análisis de Ventas Retail 2023](./analisis-ventas-retail) | Análisis exploratorio de 58k transacciones: estacionalidad, top productos, mercados internacionales y segmentación RFM de clientes | Python, Pandas, Matplotlib, NumPy |
+| [Análisis de Ventas Retail 2023](./analisis-ventas-retail) | Análisis de 58k transacciones: estacionalidad, top productos, mercados internacionales y segmentación RFM de clientes, además de un dashboard interactivo en Power BI | Python, Pandas, Matplotlib, NumPy, Power BI, DAX |
+| [Dashboard Ejecutivo de Marketing](./tcs-marketing-dashboard) | Dashboard interactivo con tarjetas de KPIs, rendimiento por canal y fuente de datos, tabla de campañas y tendencia mensual, con datos de marketing simulados | HTML, JavaScript, Chart.js |
 
 ## Habilidades técnicas
 - Python (Pandas, Matplotlib, Seaborn, Scipy)
 - SQL (PostgreSQL, SQLite)
-- Tableau
+- Power BI (DAX)
 - Excel
 - GitHub
 
