@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos crudos de contrataciones publicas (se descargan de Compras MX)
+analisis-contrataciones-publicas/*.zip
+analisis-contrataciones-publicas/*.CSV
+analisis-contrataciones-publicas/*.csv
+!analisis-contrataciones-publicas/resultados/*.csv
