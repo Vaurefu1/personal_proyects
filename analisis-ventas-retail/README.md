@@ -87,3 +87,23 @@ Un analista de datos especializado en retail puede reducir el quiebre de stock, 
 ---
 
 *Proyecto desarrollado como parte del portafolio de especialización en retail analytics.*
+
+---
+
+## Dashboard en Power BI
+
+Además del análisis en Python, construí un dashboard interactivo en Power BI con los mismos datos de ventas retail 2023.
+
+![Dashboard de ventas retail](dashboard_ventas_retail.png)
+
+**Qué incluye:**
+- Indicadores clave: ventas totales, pedidos, clientes únicos, ticket promedio y unidades vendidas.
+- Ventas mensuales, para ver la estacionalidad del año.
+- Top 10 de productos por ventas.
+- Ventas por país (mercados internacionales, sin Reino Unido).
+- Clientes por segmento RFM.
+- Filtros por país y por segmento, que actualizan todo el dashboard.
+
+**Herramientas:** Power BI Desktop, DAX (medidas), modelo de datos con relación entre ventas y segmentos RFM.
+
+**Archivo:** [dashboard_ventas_retail.pbix](dashboard_ventas_retail.pbix)
