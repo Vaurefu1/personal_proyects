@@ -9,7 +9,7 @@
 
 📓 **Notebook:** `analisis_vacantes_colocacion.ipynb`  
 📄 **Reporte ejecutivo:** `reporte_vacantes_colocacion.pdf`  
-📊 **Datos:** `datos/bolsa_trabajo.csv` (STPS, Portal del Empleo)
+📊 **Datos:** `bolsa_trabajo.csv` (STPS, Portal del Empleo)
 
 ---
 
@@ -66,10 +66,10 @@ Guanajuato registró el mayor número de colocaciones en 2025 (**34,248**), segu
 
 ## ▶️ Cómo reproducirlo
 
-1. Instala las dependencias de `requirements.txt`.
+1. Instala pandas, numpy y matplotlib.
 2. Abre `analisis_vacantes_colocacion.ipynb` en Jupyter o VS Code.
 3. Ejecuta las celdas en orden desde esta carpeta.
-4. El notebook lee `datos/bolsa_trabajo.csv` y genera tablas y gráficas en `resultados/` y `graficas/`.
+4. El notebook lee `bolsa_trabajo.csv` y genera tablas y gráficas en `resultados/` y `graficas/`.
 
 ## Fuentes
 
