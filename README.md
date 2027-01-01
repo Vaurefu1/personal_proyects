@@ -17,6 +17,7 @@ Python, SQL, Tableau and Power BI.
 | [Marketing Executive Summary Dashboard](./tcs-marketing-dashboard) | Interactive dashboard with KPI cards, channel and data source performance, campaign table and monthly trends, built with simulated marketing data | HTML, JavaScript, Chart.js |
 | [Federal Public Procurement Analysis 2023-2025](./analisis-contrataciones-publicas) | Analysis of 412k federal government contracts: direct award vs. public tender by number and amount, main exception causes, top institutions, supplier concentration and company size, using open data from Compras MX | Python, Pandas, Matplotlib |
 | [Retail Demand and Inventory Forecasting](./pronostico-demanda-inventario-retail) | Weekly demand forecasts for 25 products across 58,000 transactions; compares two baseline methods (4-week moving average: 24.8% WAPE), forecasts the next four weeks, and estimates reference reorder points. | Python, Pandas, NumPy, Matplotlib |
+| [Job Vacancies and Placements in Mexico 2010-2025](./vacantes-colocacion-laboral-mexico) | Trends in job seekers served, job openings and placements reported by Mexico's National Employment Service (2010-2025, plus partial 2026 data), with a state comparison. In 2025, placements fell 3.2% while job seekers served rose 6.4% | Python, Pandas, NumPy, Matplotlib |
 
 ## Technical Skills
 - Python (Pandas, Matplotlib, Seaborn, Scipy)
@@ -51,6 +52,7 @@ análisis de datos usando Python, SQL, Tableau y Power BI.
 | [Dashboard Ejecutivo de Marketing](./tcs-marketing-dashboard) | Dashboard interactivo con tarjetas de KPIs, rendimiento por canal y fuente de datos, tabla de campañas y tendencia mensual, con datos de marketing simulados | HTML, JavaScript, Chart.js |
 | [Análisis de Contrataciones Públicas Federales 2023-2025](./analisis-contrataciones-publicas) | Análisis de 412 mil contratos del gobierno federal: adjudicación directa frente a licitación por número e importe, causas de excepción, instituciones, concentración de proveedores y tamaño de empresa, con datos abiertos de Compras MX | Python, Pandas, Matplotlib |
 | [Pronóstico de Demanda e Inventario Retail](./pronostico-demanda-inventario-retail) | Pronóstico semanal de demanda para 25 productos con 58 mil transacciones; comparación de dos métodos sencillos (promedio móvil de 4 semanas: WAPE 24.8%), pronóstico para las próximas 4 semanas y puntos de reorden de referencia. | Python, Pandas, NumPy, Matplotlib |
+| [Vacantes y Colocación Laboral en México 2010-2025](./vacantes-colocacion-laboral-mexico) | Evolución de personas atendidas, puestos de trabajo y colocaciones del Servicio Nacional de Empleo (2010-2025, con corte parcial de 2026) y comparación por estado. En 2025 las colocaciones bajaron 3.2% mientras la atención subió 6.4% | Python, Pandas, NumPy, Matplotlib |
 
 ## Habilidades técnicas
 - Python (Pandas, Matplotlib, Seaborn, Scipy)
